@@ -6,6 +6,7 @@
     - Power adapter which supports USB Type-C PD 2.0 with 12V/2A
     - A dummy 12V power adapter with USB C tail will also work.
 - USB Male A to Male A cable. USB C to USB A cable does not work on all PCs.
+- USB to TTL cable (3.3V). See [UART Serial Console](https://docs.radxa.com/en/rock5/rock5b/radxa-os/serial)
 
 ## Boot Dragon Q6A into EDL Download Mode
 
