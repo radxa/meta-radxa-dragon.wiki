@@ -11,7 +11,7 @@
 
 - Press and hold the EDL button.
 - Plug in the Type-C power cable to power Dragon Q6A.
-- Connect one end of the USB A-to-A cable to the PC and the other end to the Dragon Q6A.
+- Connect one end of the USB A-to-A cable to the PC and the other end to the blue USB 3.0 port on Dragon Q6A.
 - Check the device `9008` on the PC.
 
 ```
