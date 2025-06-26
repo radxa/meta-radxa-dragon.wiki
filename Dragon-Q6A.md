@@ -1,3 +1,13 @@
+## Requirement
+
+- Dragon Q6A with SPI Nor Flash on board
+- UFS Module
+- Power supply
+    - Power adapter which supports USB Type-C PD 2.0 with 12V/2A
+    - A dummy 12V power adapter with USB C tail will also work.
+- USB Male A to Male A cable. USB C to USB A cable does not working on all PCs.
+
+
 ## Boot Dragon Q6A into EDL Download Mode
 
 - Press and hold the EDL button.
