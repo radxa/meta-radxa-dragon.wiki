@@ -39,7 +39,7 @@ repo sync
 git clone git@github.com:radxa/meta-radxa-dragon.git layers/meta-radxa-dragon -b scarthgap
 ```
 
-3，Build machine qcs6490-dragon-q6a
+3. Build machine qcs6490-dragon-q6a
 
 ```
 export EXTRALAYERS="meta-radxa-dragon"
