@@ -47,3 +47,30 @@ export MACHINE="qcs6490-dragon-q6a"
 MACHINE=${MACHINE} DISTRO=qcom-wayland QCOM_SELECTED_BSP=custom source setup-environment
 bitbake qcom-multimedia-image
 ```
+
+## FAQs
+
+1.Add more pakages
+
+Add the following lines to file qcs6490-dragon-q6a.conf
+
+```
+IMAGE_INSTALL:append = " \
+    alsa-utils \
+    evtest \
+    e2fsprogs \
+    gptfdisk \
+    i2c-tools \
+    iperf3 \
+    libgpiod \
+    libgpiod-dev \
+    libgpiod-tools \
+    memtester \
+    parted \
+    pciutils \
+    stress-ng \
+    util-linux \
+    usbutils \
+    wifibt-firmware-aic8800d80-usb \
+"
+```
