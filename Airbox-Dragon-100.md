@@ -45,3 +45,30 @@ export MACHINE="qcs9075-airbox-dragon-100"
 MACHINE=${MACHINE} DISTRO=qcom-wayland QCOM_SELECTED_BSP=custom source setup-environment
 bitbake qcom-multimedia-image
 ```
+
+## FAQs
+
+1.Add more pakages
+
+Add the following lines to file qcs9075-airbox-dragon-100.conf
+
+```
+IMAGE_INSTALL:append = " \
+    alsa-utils \
+    evtest \
+    e2fsprogs \
+    gptfdisk \
+    i2c-tools \
+    iperf3 \
+    libgpiod \
+    libgpiod-dev \
+    libgpiod-tools \
+    memtester \
+    parted \
+    pciutils \
+    stress-ng \
+    util-linux \
+    usbutils \
+    linux-firmware-iwlwifi-7265 \
+"
+```
