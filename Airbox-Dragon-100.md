@@ -69,6 +69,7 @@ IMAGE_INSTALL:append = " \
     stress-ng \
     util-linux \
     usbutils \
-    linux-firmware-iwlwifi-7265 \
+    linux-firmware-iwlwifi-7265d \
+    linux-firmware-ibt-hw-37-8 \
 "
 ```
