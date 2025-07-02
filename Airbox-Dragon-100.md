@@ -48,7 +48,7 @@ bitbake qcom-multimedia-image
 
 ## FAQs
 
-1.Add more pakages
+1.Add more packages
 
 Add the following lines to file qcs9075-airbox-dragon-100.conf
 
