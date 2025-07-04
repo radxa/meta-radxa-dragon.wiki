@@ -66,6 +66,8 @@ IMAGE_INSTALL:append = " \
     memtester \
     parted \
     pciutils \
+    picocom \
+    ppp \
     stress-ng \
     util-linux \
     usbutils \
