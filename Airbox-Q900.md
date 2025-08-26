@@ -20,7 +20,7 @@ Bus 001 Device 039: ID 05c6:9008 Qualcomm, Inc. Gobi Wireless Modem (QDL mode)
 ...
 ```
 
-## Build Yocto image for Airbox Dragon 100
+## Build Yocto image for Airbox Q900
 
 1. Download Qualcomm Yocto and the supporting layers:
 
