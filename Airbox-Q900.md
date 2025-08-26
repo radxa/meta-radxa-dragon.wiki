@@ -9,7 +9,7 @@
 ## Boot Airbox Q900 into EDL Download Mode
 
 - Press and hold the EDL button.
-- Plug in the DC power cable to power Airbox Dragon 100.
+- Plug in the DC power cable to power Airbox Q900.
 - Connect one end of the USB A-to-A cable to the PC and the other end to the upper USB 3.0 port on Airbox Dragon 100.
 - Check the device `9008` on the PC.
 
