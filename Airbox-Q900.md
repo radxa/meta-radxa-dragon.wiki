@@ -6,7 +6,7 @@
 - USB Male A to Male A cable. USB C to USB A cable does not work on all PCs.
 - USB A to USB C cable for serial debug
 
-## Boot Airbox Dragon 100 into EDL Download Mode
+## Boot Airbox Q900 into EDL Download Mode
 
 - Press and hold the EDL button.
 - Plug in the DC power cable to power Airbox Dragon 100.
