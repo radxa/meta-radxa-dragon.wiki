@@ -52,7 +52,7 @@ bitbake qcom-multimedia-image
 
 1.Add more packages
 
-Add the following lines to file qcs6490-dragon-q6a.conf
+Add the following lines to file qcs6490-radxa-dragon-q6a.conf
 
 ```
 IMAGE_INSTALL:append = " \
