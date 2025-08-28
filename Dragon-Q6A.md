@@ -39,11 +39,11 @@ repo sync
 git clone git@github.com:radxa/meta-radxa-dragon.git layers/meta-radxa-dragon -b scarthgap
 ```
 
-3. Build machine qcs6490-dragon-q6a
+3. Build machine qcs6490-radxa-dragon-q6a
 
 ```
 export EXTRALAYERS="meta-radxa-dragon"
-export MACHINE="qcs6490-dragon-q6a"
+export MACHINE="qcs6490-radxa-dragon-q6a"
 MACHINE=${MACHINE} DISTRO=qcom-wayland QCOM_SELECTED_BSP=custom source setup-environment
 bitbake qcom-multimedia-image
 ```
