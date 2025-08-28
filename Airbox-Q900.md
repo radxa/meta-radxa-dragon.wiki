@@ -37,11 +37,11 @@ repo sync
 git clone git@github.com:radxa/meta-radxa-dragon.git layers/meta-radxa-dragon -b scarthgap
 ```
 
-3. Build machine qcs9075-airbox-q900
+3. Build machine qcs9075-radxa-airbox-q900
 
 ```
 export EXTRALAYERS="meta-radxa-dragon"
-export MACHINE="qcs9075-airbox-q900"
+export MACHINE="qcs9075-radxa-airbox-q900"
 MACHINE=${MACHINE} DISTRO=qcom-wayland QCOM_SELECTED_BSP=custom source setup-environment
 bitbake qcom-multimedia-image
 ```
@@ -50,7 +50,7 @@ bitbake qcom-multimedia-image
 
 1.Add more packages
 
-Add the following lines to file qcs9075-airbox-q900.conf
+Add the following lines to file qcs9075-radxa-airbox-q900.conf
 
 ```
 IMAGE_INSTALL:append = " \
