@@ -1,16 +1,16 @@
 ## Requirement
 
-- Airbox Q900
+- AIRbox Q900
 - Power supply
     - DC 12V Power adapter
 - USB Male A to Male A cable. USB C to USB A cable does not work on all PCs.
 - USB A to USB C cable for serial debug
 
-## Boot Airbox Q900 into EDL Download Mode
+## Boot AIRbox Q900 into EDL Download Mode
 
 - Press and hold the EDL button.
-- Plug in the DC power cable to power Airbox Q900.
-- Connect one end of the USB A-to-A cable to the PC and the other end to the upper USB 3.0 port on Airbox Dragon 100.
+- Plug in the DC power cable to power AIRbox Q900.
+- Connect one end of the USB A-to-A cable to the PC and the other end to the upper USB 3.0 port on AIRbox Q900.
 - Check the device `9008` on the PC.
 
 ```
@@ -20,7 +20,7 @@ Bus 001 Device 039: ID 05c6:9008 Qualcomm, Inc. Gobi Wireless Modem (QDL mode)
 ...
 ```
 
-## Build Yocto image for Airbox Q900
+## Build Yocto image for AIRbox Q900
 
 1. Download Qualcomm Yocto and the supporting layers:
 
