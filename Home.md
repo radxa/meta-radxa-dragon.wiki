@@ -4,4 +4,4 @@
 |---|---|---|
 | Dragon Q6A | [Wiki](https://github.com/radxa/meta-radxa-dragon/wiki/dragon-q6a) | [README](https://github.com/radxa/meta-radxa-dragon/blob/wrynose/README-Radxa-Dragon-Q6A.md) |
 | Radxa AIRbox Q900 | [Wiki](https://github.com/radxa/meta-radxa-dragon/wiki/Airbox-Q900) | [README](https://github.com/radxa/meta-radxa-dragon/blob/meta-qcom-qli-2.0/README-Radxa-AIRbox-Q900.md) |
-| Radxa VMARC-Q9075 IO | — | [README](https://github.com/radxa/meta-radxa-dragon/blob/meta-qcom-qli-2.0/README-Radxa-VMARC-Q9075-IO.md) |
+| Radxa VMARC-Q9075 IO (DK703) | — | [README](https://github.com/radxa/meta-radxa-dragon/blob/meta-qcom-qli-2.0/README-Radxa-VMARC-Q9075-IO.md) |
